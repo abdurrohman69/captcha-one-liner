@@ -8,9 +8,9 @@ and prints the same line to stdout. Stdlib only, deterministic, no network.
 import os
 
 LINE = (
-    "Select all the traffic lights. Take your time \u2014 "
-    "we've already decided you're a robot; "
-    "we're just enjoying the show."
+    "You've clicked 31 squares, missed one 4-pixel bicycle, "
+    "and just whispered 'please' to a checkbox. "
+    "Congratulations, human: no robot begs this badly."
 )
 
 
